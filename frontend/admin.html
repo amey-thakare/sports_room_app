@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: #111;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #22c55e;
+      color: white;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .danger {
+      background: red;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <h2>🛠 Admin Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3>All Bookings</h3>
+    <button onclick="loadAllBookings()">Load Bookings</button>
+    <div id="bookings"></div>
+  </div>
+
+</div>
+
+<div class="card">
+  <h3>Add Slot</h3>
+
+  <select id="roomSelect"></select>
+  <input type="text" id="slotTime" placeholder="e.g. 6-7 PM">
+
+  <button onclick="addSlot()">Add Slot</button>
+</div>
+
+<div class="card">
+  <h3>Add New Room</h3>
+
+  <input type="text" id="roomName" placeholder="Enter room name (e.g. Football)">
+  <button onclick="addRoom()">Add Room</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

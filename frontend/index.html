@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sports Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>
+  🏟️ Sports Booking System
+  <button onclick="logout()" style="
+    float:right;
+    margin-right:20px;
+    padding:8px 15px;
+    background:#ef4444;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+  ">
+    Logout
+  </button>
+</h1>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Rooms</h2>
+    <button onclick="loadRooms()">⚡ Load Rooms</button>
+    <div id="rooms"></div>
+  </div>
+
+  <div class="card">
+    <h2>Time Slots</h2>
+    <div id="slots"></div>
+  </div>
+
+  <div class="card">
+    <h2>Booking History</h2>
+    <button onclick="loadHistory()">📜 View History</button>
+    <div id="history"></div>
+  </div>
+
+
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

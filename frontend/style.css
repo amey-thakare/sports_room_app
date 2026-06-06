@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  text-align: center;
+}
+
+/* HEADER */
+h1 {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* CARDS */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 25px;
+  width: 280px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(59,130,246,0.6);
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* ROOMS BUTTON STYLE */
+#rooms button {
+  display: block;
+  width: 100%;
+}
+
+/* SLOT BUTTONS */
+#slots button {
+  margin: 6px;
+}
+
+/* HISTORY */
+#history div {
+  background: rgba(255,255,255,0.08);
+  margin: 6px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* SECTION TITLES */
+h2 {
+  margin-top: 10px;
+}
